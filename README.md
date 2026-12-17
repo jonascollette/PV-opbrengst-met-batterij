@@ -2,7 +2,7 @@
 
 Python-scripts voor ons bachelorproject over de bestaande PV-installatie op een gebouw.
 
-De scripts doen vier dingen:
+De scripts doen vijf dingen:
 
 1. De zonne-instraling op de daken berekenen uit NASA POWER-data.
 
